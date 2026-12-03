@@ -6,10 +6,10 @@
 | Параметр | Значение |
 |---|---|
 | Репозиторий | `laptop-repair-nsk` (⏳ ссылка) |
-| URL сайта | https://__GH_USER__.github.io/laptop-repair-nsk/ |
+| URL сайта | https://razvod-svinei123.github.io/laptop-repair-nsk/ |
 | Источник публикации | Deploy from a branch → `main` → `/ (root)` |
-| robots.txt | https://__GH_USER__.github.io/laptop-repair-nsk/robots.txt — в нём `Sitemap: https://__GH_USER__.github.io/laptop-repair-nsk/sitemap.xml` |
-| sitemap.xml | https://__GH_USER__.github.io/laptop-repair-nsk/sitemap.xml — 4 URL: главная, services, prices, order |
+| robots.txt | https://razvod-svinei123.github.io/laptop-repair-nsk/robots.txt — в нём `Sitemap: https://razvod-svinei123.github.io/laptop-repair-nsk/sitemap.xml` |
+| sitemap.xml | https://razvod-svinei123.github.io/laptop-repair-nsk/sitemap.xml — 4 URL: главная, services, prices, order |
 
 Страницы-цели: `services.html`, `prices.html`, `order.html`, скачиваемый `price-list.pdf`; служебные `thanks.html` и `utm-test.html` закрыты `noindex` и `Disallow` и не включены в sitemap.
 
@@ -19,7 +19,7 @@
 | Параметр | Значение |
 |---|---|
 | Аккаунт | SEO-Учебный аккаунт |
-| Ресурс | `__GH_USER__.github.io/laptop-repair-nsk/` |
+| Ресурс | `razvod-svinei123.github.io/laptop-repair-nsk/` |
 | Поток данных | Ремонт ноутбуков НСК – учебный сайт |
 | Идентификатор | `G-⏳` (можно замаскировать: `G-SDW******`) |
 | Часовой пояс / валюта | (GMT+07:00) Новосибирск / RUB |
@@ -31,7 +31,7 @@
 | Параметр | Значение |
 |---|---|
 | Имя счётчика | Ремонт ноутбуков НСК – учебный сайт |
-| Адрес | `__GH_USER__.github.io/laptop-repair-nsk/` |
+| Адрес | `razvod-svinei123.github.io/laptop-repair-nsk/` |
 | Часовой пояс | (GMT+07:00) Новосибирск |
 | Номер счётчика | ⏳ |
 | Вебвизор, карта скроллинга, карта кликов, аналитика форм | включены ☐ (`screenshots/ym-behavior.png`) |
@@ -76,13 +76,13 @@
 | Прокрутка 90% | `scroll` | В Метрике — только карта скроллинга, отдельной цели нет. |
 
 ## 6. UTM-разметка
-Ссылки собраны на странице `utm-test.html` (https://__GH_USER__.github.io/laptop-repair-nsk/utm-test.html).
+Ссылки собраны на странице `utm-test.html` (https://razvod-svinei123.github.io/laptop-repair-nsk/utm-test.html).
 
 | № | Ссылка | Яндекс Метрика | Google Analytics |
 |---|---|---|---|
-| 1 | `https://__GH_USER__.github.io/laptop-repair-nsk/?utm_source=yandex&utm_medium=cpc&utm_campaign=nsk_test` | ⏳ | ⏳ |
-| 2 | `https://__GH_USER__.github.io/laptop-repair-nsk/?utm_source=vk&utm_medium=social&utm_campaign=nsk_test` | ⏳ | ⏳ |
-| 3 | `https://__GH_USER__.github.io/laptop-repair-nsk/prices.html?utm_source=email&utm_medium=newsletter&utm_campaign=nsk_test` | ⏳ | ⏳ |
+| 1 | `https://razvod-svinei123.github.io/laptop-repair-nsk/?utm_source=yandex&utm_medium=cpc&utm_campaign=nsk_test` | ⏳ | ⏳ |
+| 2 | `https://razvod-svinei123.github.io/laptop-repair-nsk/?utm_source=vk&utm_medium=social&utm_campaign=nsk_test` | ⏳ | ⏳ |
+| 3 | `https://razvod-svinei123.github.io/laptop-repair-nsk/prices.html?utm_source=email&utm_medium=newsletter&utm_campaign=nsk_test` | ⏳ | ⏳ |
 
 Где смотреть: **Метрика** — Отчёты → Источники → Метки UTM (группировки «UTM Source / Medium / Campaign»). **GA4** — Отчёты → В реальном времени, карточки по источнику/каналу/кампании (в обычных отчётах «Привлечение трафика» данные появятся через 24–48 ч).
 На что обратить внимание в GA4: канал по умолчанию определяется по `medium` — `cpc` → Paid Search, `social` → Organic Social, а `newsletter` в стандартную группу «Email» **не попадает** (ждёт `email`/`e-mail`) и будет в «Unassigned». Это нормально; источник и medium при этом отображаются верно (скриншоты: `screenshots/ym-utm.png`, `screenshots/ga-utm.png`).
