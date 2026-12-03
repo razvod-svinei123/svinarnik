@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+Disallow: /utm-test.html
+
+Sitemap: https://__GH_USER__.github.io/laptop-repair-nsk/sitemap.xml
