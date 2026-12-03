@@ -5,11 +5,11 @@
 ## 1. Публикация на GitHub Pages
 | Параметр | Значение |
 |---|---|
-| Репозиторий | `laptop-repair-nsk` (⏳ ссылка) |
-| URL сайта | https://razvod-svinei123.github.io/laptop-repair-nsk/ |
+| Репозиторий | `svinarnik` (⏳ ссылка) |
+| URL сайта | https://razvod-svinei123.github.io/svinarnik/ |
 | Источник публикации | Deploy from a branch → `main` → `/ (root)` |
-| robots.txt | https://razvod-svinei123.github.io/laptop-repair-nsk/robots.txt — в нём `Sitemap: https://razvod-svinei123.github.io/laptop-repair-nsk/sitemap.xml` |
-| sitemap.xml | https://razvod-svinei123.github.io/laptop-repair-nsk/sitemap.xml — 4 URL: главная, services, prices, order |
+| robots.txt | https://razvod-svinei123.github.io/svinarnik/robots.txt — в нём `Sitemap: https://razvod-svinei123.github.io/svinarnik/sitemap.xml` |
+| sitemap.xml | https://razvod-svinei123.github.io/svinarnik/sitemap.xml — 4 URL: главная, services, prices, order |
 
 Страницы-цели: `services.html`, `prices.html`, `order.html`, скачиваемый `price-list.pdf`; служебные `thanks.html` и `utm-test.html` закрыты `noindex` и `Disallow` и не включены в sitemap.
 
@@ -19,7 +19,7 @@
 | Параметр | Значение |
 |---|---|
 | Аккаунт | SEO-Учебный аккаунт |
-| Ресурс | `razvod-svinei123.github.io/laptop-repair-nsk/` |
+| Ресурс | `razvod-svinei123.github.io/svinarnik/` |
 | Поток данных | Ремонт ноутбуков НСК – учебный сайт |
 | Идентификатор | `G-⏳` (можно замаскировать: `G-SDW******`) |
 | Часовой пояс / валюта | (GMT+07:00) Новосибирск / RUB |
@@ -31,7 +31,7 @@
 | Параметр | Значение |
 |---|---|
 | Имя счётчика | Ремонт ноутбуков НСК – учебный сайт |
-| Адрес | `razvod-svinei123.github.io/laptop-repair-nsk/` |
+| Адрес | `razvod-svinei123.github.io/svinarnik/` |
 | Часовой пояс | (GMT+07:00) Новосибирск |
 | Номер счётчика | ⏳ |
 | Вебвизор, карта скроллинга, карта кликов, аналитика форм | включены ☐ (`screenshots/ym-behavior.png`) |
@@ -42,14 +42,14 @@
 ## 4. Цели в Яндекс Метрике
 | № | Название цели | Тип | Условие | Сравнение | Почему именно так |
 |---|---|---|---|---|---|
-| 1 | Дошёл до страницы цен | Посещение страниц | URL содержит `prices.html` | **содержит** | Адрес на GitHub Pages длинный (`…/laptop-repair-nsk/prices.html`), а ссылки могут нести `?utm_…`; «совпадает» сломалось бы от любого параметра, «содержит» устойчиво к ним и к смене логина/домена. |
+| 1 | Дошёл до страницы цен | Посещение страниц | URL содержит `prices.html` | **содержит** | Адрес на GitHub Pages длинный (`…/svinarnik/prices.html`), а ссылки могут нести `?utm_…`; «совпадает» сломалось бы от любого параметра, «содержит» устойчиво к ним и к смене логина/домена. |
 | 2 | Дошёл до страницы услуг | Посещение страниц | URL содержит `services.html` | **содержит** | То же: не зависит от домена и параметров. |
 | 3 | Открыл форму заявки | Посещение страниц | URL содержит `order.html` | **содержит** | То же. |
 | 4 | Клик по номеру телефона | Клик по номеру телефона | Автоматическая | — | Автоцель по ссылкам `tel:`; у нас их несколько (шапка, hero, контакты). |
 | 5 | Клик по email | Клик по email | Автоматическая | — | Автоцель по `mailto:`. |
 | 6 | Скачал прайс-лист | Загрузка файла | Файл `price-list.pdf` | **содержит** | Достаточно имени файла; полный путь зависит от хостинга. |
 | 7 | Перешёл на внешнюю ссылку | Переход на внешнюю ссылку | Адрес содержит `2gis.ru` (и/или `vk.com`) | **содержит** | Внешних ссылок две; «содержит» по домену ловит любую страницу домена. Если нужны обе — одна цель с двумя условиями «или». |
-| 8 | Главная (шаг воронки) | Посещение страниц | URL — регулярное выражение `^https?://[^/]+/laptop-repair-nsk/(index\.html)?(\?.*)?$` | **регулярное выражение** | Главная открывается и как `/laptop-repair-nsk/`, и как `/index.html`, и с UTM-метками. «Содержит index.html» пропустил бы адрес без имени файла. |
+| 8 | Главная (шаг воронки) | Посещение страниц | URL — регулярное выражение `^https?://[^/]+/svinarnik/(index\.html)?(\?.*)?$` | **регулярное выражение** | Главная открывается и как `/svinarnik/`, и как `/index.html`, и с UTM-метками. «Содержит index.html» пропустил бы адрес без имени файла. |
 | 9 | Отправил заявку (шаг воронки) | Посещение страниц | URL содержит `thanks.html` | **содержит** | Форма ведёт на страницу «Спасибо» — это надёжный признак отправки. |
 
 Скриншоты: ⏳ `screenshots/ym-goals.png` (список целей).
@@ -76,13 +76,13 @@
 | Прокрутка 90% | `scroll` | В Метрике — только карта скроллинга, отдельной цели нет. |
 
 ## 6. UTM-разметка
-Ссылки собраны на странице `utm-test.html` (https://razvod-svinei123.github.io/laptop-repair-nsk/utm-test.html).
+Ссылки собраны на странице `utm-test.html` (https://razvod-svinei123.github.io/svinarnik/utm-test.html).
 
 | № | Ссылка | Яндекс Метрика | Google Analytics |
 |---|---|---|---|
-| 1 | `https://razvod-svinei123.github.io/laptop-repair-nsk/?utm_source=yandex&utm_medium=cpc&utm_campaign=nsk_test` | ⏳ | ⏳ |
-| 2 | `https://razvod-svinei123.github.io/laptop-repair-nsk/?utm_source=vk&utm_medium=social&utm_campaign=nsk_test` | ⏳ | ⏳ |
-| 3 | `https://razvod-svinei123.github.io/laptop-repair-nsk/prices.html?utm_source=email&utm_medium=newsletter&utm_campaign=nsk_test` | ⏳ | ⏳ |
+| 1 | `https://razvod-svinei123.github.io/svinarnik/?utm_source=yandex&utm_medium=cpc&utm_campaign=nsk_test` | ⏳ | ⏳ |
+| 2 | `https://razvod-svinei123.github.io/svinarnik/?utm_source=vk&utm_medium=social&utm_campaign=nsk_test` | ⏳ | ⏳ |
+| 3 | `https://razvod-svinei123.github.io/svinarnik/prices.html?utm_source=email&utm_medium=newsletter&utm_campaign=nsk_test` | ⏳ | ⏳ |
 
 Где смотреть: **Метрика** — Отчёты → Источники → Метки UTM (группировки «UTM Source / Medium / Campaign»). **GA4** — Отчёты → В реальном времени, карточки по источнику/каналу/кампании (в обычных отчётах «Привлечение трафика» данные появятся через 24–48 ч).
 На что обратить внимание в GA4: канал по умолчанию определяется по `medium` — `cpc` → Paid Search, `social` → Organic Social, а `newsletter` в стандартную группу «Email» **не попадает** (ждёт `email`/`e-mail`) и будет в «Unassigned». Это нормально; источник и medium при этом отображаются верно (скриншоты: `screenshots/ym-utm.png`, `screenshots/ga-utm.png`).
